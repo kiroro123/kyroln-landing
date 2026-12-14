@@ -1,0 +1,2 @@
+[README.txt](https://github.com/user-attachments/files/36306056/README.txt)
+Static apex landing page. Open index.html locally. No JavaScript or external assets. Deploy only after approval, using a separate virtual host for kyroln.my, valid TLS certificate, HTTP-to-HTTPS redirect and HTTPS static index response 200. Do not change profile.kyroln.my or DNS/Cloudflare without approval. Desktop dimensions are inferred from mobile reference. No live deployment performed.
